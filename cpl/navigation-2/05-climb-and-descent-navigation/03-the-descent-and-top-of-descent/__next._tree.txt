@@ -1,0 +1,6 @@
+:HL["/easy-pilot/_next/static/chunks/2euihqkyn-j30.css","style"]
+:HL["/easy-pilot/_next/static/chunks/17afc4-ut4_mp.css","style"]
+:HL["/easy-pilot/_next/static/media/303804218d80822e-s.p.3lj349bs9hfu1.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/easy-pilot/_next/static/media/612838607db3d51d-s.p.2-6hkzwn24m5-.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/easy-pilot/_next/static/media/d9b5d46d9a89ffe6-s.p.0xxdg0o7uh536.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+0:{"tree":{"name":"","param":null,"prefetchHints":4176,"slots":{"children":{"name":"program","param":{"type":"d","key":"cpl","siblings":["checkride","dev","simulators","vor"]},"prefetchHints":4192,"slots":{"children":{"name":"subject","param":{"type":"d","key":"navigation-2","siblings":[]},"prefetchHints":4192,"slots":{"children":{"name":"module","param":{"type":"d","key":"05-climb-and-descent-navigation","siblings":[]},"prefetchHints":4192,"slots":{"children":{"name":"lesson","param":{"type":"d","key":"03-the-descent-and-top-of-descent","siblings":[]},"prefetchHints":4192,"slots":{"children":{"name":"__PAGE__","param":null,"prefetchHints":4256,"slots":null}}}}}}}}}}},"staleTime":300,"buildId":"KbbyowcPz7VH1Tzb6Kcpe"}
